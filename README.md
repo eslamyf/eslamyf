@@ -102,8 +102,8 @@ I'm a **Full-Stack Developer** from **Qena, Egypt**, building complete web appli
 
 | Project | What it is | Links |
 |---|---|---|
-| 💼 **Business Management System** | Business management web application with a live dashboard deployment (JavaScript/TypeScript) | [Live](https://business-manager-nine-theta.vercel.app) · [Code](https://github.com/eslamyf/business-management-system) |
-| 📚 **Educational Platform** | Full-stack LMS — courses, lessons, quizzes, progress tracking (React, Node.js, Express, MongoDB) | [Live](https://educational-platform-psi-wine.vercel.app) · [Code](https://github.com/eslamyf/educational-platform) |
+| 💼 **Mizan (ميزان) ERP** | Egyptian ERP system (MERN) — sales, purchasing, inventory, treasury, accounting, payroll, assets, and taxes | [Live](https://business-manager-nine-theta.vercel.app) · [Code](https://github.com/eslamyf/business-management-system) |
+| 📚 **Nawa (نَوَى) Educational Platform** | Arabic RTL e-learning platform frontend (React 19 + Vite) — course catalog, cart/checkout demo, student & instructor dashboards | [Live](https://educational-platform-two-self.vercel.app) · [Code](https://github.com/eslamyf/educational-platform) |
 | 🤖 **AI Tech Studio** | Open-source AI software engineering platform powered by multi-agent orchestration (Python) | [Code](https://github.com/eslamyf/ai-tech-studio) |
 | 🛒 **Smart Store Management System** | Store management with a Python tkinter GUI — products, cart, promo codes, invoices, sales stats | [Code](https://github.com/eslamyf/smart-store-management-system) |
 | ⚽ **Messi Tribute Project** | Responsive tribute site for Lionel Messi (HTML, CSS, JavaScript) | [Live](https://eslamyf.github.io/Messi-Tribute-Project/) · [Code](https://github.com/eslamyf/Messi-Tribute-Project) |
