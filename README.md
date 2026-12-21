@@ -45,9 +45,9 @@
 | **Business Management System** | Business management web application with a live dashboard deployment. | [Live](https://business-manager-nine-theta.vercel.app) · [Code](https://github.com/eslamyf/business-management-system) |
 | **Educational Platform** | Full-stack learning management system with courses, lessons, quizzes, and progress tracking. Built with React, Node.js, Express, and MongoDB. | [Live](https://educational-platform-psi-wine.vercel.app) · [Code](https://github.com/eslamyf/educational-platform) |
 | **AI Tech Studio** | Open-source AI software engineering platform powered by multi-agent orchestration and workflow automation. Built with Python. | [Code](https://github.com/eslamyf/ai-tech-studio) |
-| **Smart Store Management System** | Store management system built with Python. | [Code](https://github.com/eslamyf/smart-store-management-system) |
-| **Messi Tribute Project** | Tribute website for Lionel Messi showcasing his biography, career achievements, and statistics. | [Code](https://github.com/eslamyf/Messi-Tribute-Project) |
-| **Array ADT Implementation** | Data structures coursework: an Array Abstract Data Type (ADT) implementation in C++. | [Code](https://github.com/eslamyf/Array_ADT_Implementation_Data_Structure) |
+| **Smart Store Management System** | Store management system with a Python tkinter GUI — product management, cart, promo codes, invoices, and sales statistics. | [Code](https://github.com/eslamyf/smart-store-management-system) |
+| **Messi Tribute Project** | Tribute website for Lionel Messi showcasing his biography, career achievements, and statistics. | [Live](https://eslamyf.github.io/Messi-Tribute-Project/) · [Code](https://github.com/eslamyf/Messi-Tribute-Project) |
+| **Array ADT Implementation** | Data structures coursework: a Smart Dynamic Array (Array ADT) implementation in C++ using OOP. | [Code](https://github.com/eslamyf/Array_ADT_Class_and_Main.cpp) |
 
 ## 📫 Connect
 
